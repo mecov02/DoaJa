@@ -1,0 +1,108 @@
+/* ================================================
+   DoaJá - Folha de estilo RESPONSIVA
+   Media queries gerais para tablet e mobile.
+   Os componentes específicos (cabeçalho, rodapé,
+   páginas) têm os seus próprios media queries.
+   ================================================ */
+
+/* ---------- Tablet (até 968px) ---------- */
+@media (max-width: 968px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.35rem; }
+
+    .titulo-seccao__principal {
+        font-size: 1.875rem;
+    }
+
+    .banner-pagina__titulo {
+        font-size: 2.25rem;
+    }
+
+    .grid--4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid--3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .seccao {
+        padding: var(--espaco-grande) 0;
+    }
+}
+
+/* ---------- Mobile (até 600px) ---------- */
+@media (max-width: 600px) {
+    html {
+        font-size: 15px;
+    }
+
+    h1 { font-size: 1.75rem; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.25rem; }
+
+    .container {
+        padding: 0 var(--espaco-medio);
+    }
+
+    .titulo-seccao__principal {
+        font-size: 1.5rem;
+    }
+
+    .banner-pagina {
+        padding: var(--espaco-grande) 0;
+    }
+
+    .banner-pagina__titulo {
+        font-size: 1.875rem;
+    }
+
+    .grid--4,
+    .grid--3,
+    .grid--2 {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao {
+        padding: var(--espaco-medio);
+    }
+
+    .botao {
+        width: 100%;
+        margin-bottom: var(--espaco-pequeno);
+    }
+
+    .visivel-mobile {
+        display: block;
+    }
+
+    .escondido-mobile {
+        display: none;
+    }
+}
+
+/* ---------- Mobile pequeno (até 380px) ---------- */
+@media (max-width: 380px) {
+    html {
+        font-size: 14px;
+    }
+
+    .seccao {
+        padding: var(--espaco-medio) 0;
+    }
+}
+
+/* ---------- Impressão ---------- */
+@media print {
+    #cabecalho-principal,
+    #rodape-principal,
+    .botao {
+        display: none;
+    }
+
+    body {
+        background-color: var(--cor-branca);
+        color: black;
+    }
+}

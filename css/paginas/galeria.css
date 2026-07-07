@@ -1,0 +1,113 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Galeria
+   ================================================ */
+
+/* ---------- Filtros ---------- */
+.filtros-galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: var(--espaco-pequeno);
+    margin-bottom: var(--espaco-grande);
+}
+
+.filtro-botao {
+    padding: 0.5rem 1.25rem;
+    background-color: var(--cor-branca);
+    border: 2px solid var(--cor-cinzenta);
+    border-radius: 20px;
+    color: var(--cor-texto);
+    font-family: var(--fonte-titulos);
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transicao-rapida);
+}
+
+.filtro-botao:hover,
+.filtro-botao.ativo {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+/* ---------- Grid da Galeria ---------- */
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.galeria-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    cursor: pointer;
+    margin: 0;
+    aspect-ratio: 4 / 3;
+    transition: var(--transicao-media);
+}
+
+.galeria-item:hover {
+    transform: scale(1.02);
+    box-shadow: var(--sombra-media);
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.galeria-item:hover img {
+    transform: scale(1.1);
+}
+
+.galeria-item figcaption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(31, 41, 55, 0.95));
+    color: var(--cor-branca);
+    padding: var(--espaco-grande) var(--espaco-medio) var(--espaco-medio);
+    transform: translateY(20%);
+    opacity: 0;
+    transition: var(--transicao-media);
+}
+
+.galeria-item:hover figcaption {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.galeria-item figcaption strong {
+    display: block;
+    font-family: var(--fonte-titulos);
+    font-size: 1.05rem;
+    margin-bottom: 2px;
+}
+
+.galeria-item figcaption span {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-item figcaption {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

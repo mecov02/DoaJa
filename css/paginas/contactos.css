@@ -1,0 +1,159 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Contactos
+   ================================================ */
+
+/* ---------- Cartões de contacto ---------- */
+.contactos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.contacto-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+    border-bottom: 4px solid var(--cor-primaria);
+}
+
+.contacto-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.contacto-cartao__icone {
+    font-size: 2.5rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.contacto-cartao h3 {
+    color: var(--cor-primaria);
+    font-size: 1.15rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.contacto-cartao p {
+    color: var(--cor-texto-claro);
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* ---------- Formulário + Mapa ---------- */
+.formulario-mapa {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: var(--espaco-extra);
+    align-items: start;
+}
+
+.formulario-coluna .formulario {
+    margin: 0;
+    max-width: 100%;
+    margin-top: var(--espaco-medio);
+}
+
+.formulario-linha {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-medio);
+}
+
+.formulario-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espaco-pequeno);
+}
+
+.formulario-checkbox input {
+    margin-top: 5px;
+}
+
+.formulario-checkbox label {
+    margin: 0;
+    font-weight: 400;
+    color: var(--cor-texto-claro);
+    font-size: 0.95rem;
+}
+
+/* ---------- Mapa (substituição visual) ---------- */
+.mapa-substituicao {
+    background: linear-gradient(135deg, var(--cor-secundaria) 0%, var(--cor-secundaria-escura) 100%);
+    border-radius: var(--borda-raio-grande);
+    padding: var(--espaco-grande);
+    color: var(--cor-branca);
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin-top: var(--espaco-medio);
+}
+
+.mapa-substituicao::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image:
+        radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.mapa-conteudo {
+    position: relative;
+    text-align: center;
+    z-index: 1;
+}
+
+.mapa-conteudo strong {
+    display: block;
+    font-family: var(--fonte-titulos);
+    font-size: 1.5rem;
+    margin-bottom: var(--espaco-medio);
+    color: var(--cor-branca);
+}
+
+.mapa-conteudo p {
+    color: rgba(255, 255, 255, 0.95);
+    margin-bottom: var(--espaco-pequeno);
+}
+
+/* ---------- Redes sociais na página ---------- */
+.redes-sociais-contacto h3 {
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.redes-sociais-contacto .redes-sociais a {
+    background-color: var(--cor-creme-escuro);
+    color: var(--cor-primaria);
+}
+
+.redes-sociais-contacto .redes-sociais a:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .contactos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .formulario-mapa {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario-linha {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .contactos-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,179 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Newsletter
+   ================================================ */
+
+.newsletter-conteudo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-extra);
+    align-items: start;
+}
+
+/* ---------- Lado informativo ---------- */
+.newsletter-info h2 {
+    margin-bottom: var(--espaco-medio);
+}
+
+.newsletter-info h3 {
+    margin: var(--espaco-grande) 0 var(--espaco-medio);
+    color: var(--cor-primaria);
+}
+
+.lista-newsletter {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.lista-newsletter li {
+    padding: var(--espaco-medio) 0;
+    padding-left: 3rem;
+    position: relative;
+    border-bottom: 1px solid var(--cor-cinzenta);
+}
+
+.lista-newsletter li:last-child {
+    border-bottom: none;
+}
+
+.lista-newsletter li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: var(--espaco-medio);
+    width: 30px;
+    height: 30px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.lista-newsletter li strong {
+    display: block;
+    color: var(--cor-texto);
+    margin-bottom: 4px;
+    font-family: var(--fonte-titulos);
+}
+
+.lista-newsletter li span {
+    color: var(--cor-texto-claro);
+    font-size: 0.95rem;
+}
+
+/* ---------- Formulário ---------- */
+.newsletter-formulario__caixa {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-media);
+    border-top: 6px solid var(--cor-primaria);
+    text-align: center;
+}
+
+.newsletter-formulario__icone {
+    font-size: 3rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.newsletter-formulario__caixa h3 {
+    color: var(--cor-primaria);
+    font-size: 1.5rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.newsletter-formulario__caixa > p {
+    margin-bottom: var(--espaco-grande);
+}
+
+.newsletter-formulario__caixa .formulario {
+    text-align: left;
+    max-width: 100%;
+}
+
+/* ---------- Checkboxes ---------- */
+.opcoes-checkbox {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--espaco-pequeno);
+    background-color: var(--cor-creme);
+    padding: var(--espaco-medio);
+    border-radius: var(--borda-raio);
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-pequeno);
+    cursor: pointer;
+    font-weight: 400;
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+.checkbox-item input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--cor-primaria);
+}
+
+/* ---------- Botão largura total ---------- */
+.botao--largura-total {
+    width: 100%;
+}
+
+/* ---------- Benefícios ---------- */
+.beneficios-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.beneficio-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+}
+
+.beneficio-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.beneficio-cartao__icone {
+    font-size: 2.5rem;
+    margin-bottom: var(--espaco-medio);
+}
+
+.beneficio-cartao h3 {
+    font-size: 1.1rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.beneficio-cartao p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .newsletter-conteudo {
+        grid-template-columns: 1fr;
+    }
+
+    .beneficios-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .beneficios-grid {
+        grid-template-columns: 1fr;
+    }
+}

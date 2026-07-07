@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+    <defs>
+        <linearGradient id="gradGaleria" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#E8743B"/>
+            <stop offset="100%" stop-color="#2E8B57"/>
+        </linearGradient>
+    </defs>
+    <rect width="400" height="300" fill="url(#gradGaleria)"/>
+    <!-- Pessoas estilizadas -->
+    <g transform="translate(120, 180)">
+        <circle cx="0" cy="0" r="20" fill="#FFFFFF"/>
+        <path d="M -30 60 C -30 30, 30 30, 30 60 L 30 80 L -30 80 Z" fill="#FFFFFF"/>
+    </g>
+    <g transform="translate(200, 170)">
+        <circle cx="0" cy="0" r="22" fill="#FFFFFF" opacity="0.9"/>
+        <path d="M -32 65 C -32 32, 32 32, 32 65 L 32 90 L -32 90 Z" fill="#FFFFFF" opacity="0.9"/>
+    </g>
+    <g transform="translate(280, 180)">
+        <circle cx="0" cy="0" r="20" fill="#FFFFFF" opacity="0.85"/>
+        <path d="M -30 60 C -30 30, 30 30, 30 60 L 30 80 L -30 80 Z" fill="#FFFFFF" opacity="0.85"/>
+    </g>
+    <!-- Coração no topo -->
+    <path d="M 200 80 C 175 55, 150 75, 170 100 C 180 113, 200 125, 200 125 C 200 125, 220 113, 230 100 C 250 75, 225 55, 200 80 Z"
+          fill="#FFFFFF" opacity="0.95"/>
+</svg>

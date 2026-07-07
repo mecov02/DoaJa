@@ -1,0 +1,447 @@
+/* ================================================
+   DoaJá - Modo Escuro (Dark Mode) e novos componentes
+   Ativa quando o body tem o atributo data-tema="escuro"
+   Inclui também: botão voltar ao topo, botão de tema,
+   carrossel, mapa, mensagens de erro/sucesso e animações.
+   ================================================ */
+
+/* ============================================================
+   1. VARIÁVEIS DO MODO ESCURO
+   Sobrescreve as variáveis principais quando o tema é escuro.
+   ============================================================ */
+body[data-tema="escuro"] {
+    --cor-creme: #1F2937;
+    --cor-creme-escuro: #111827;
+    --cor-texto: #F9FAFB;
+    --cor-texto-claro: #D1D5DB;
+    --cor-branca: #374151;
+    --cor-cinzenta: #4B5563;
+    --cor-cinzenta-escura: #6B7280;
+}
+
+body[data-tema="escuro"] {
+    background-color: var(--cor-creme);
+    color: var(--cor-texto);
+}
+
+/* Ajustes específicos no modo escuro */
+body[data-tema="escuro"] #cabecalho-principal {
+    background-color: #111827;
+    border-bottom: 1px solid #374151;
+}
+
+body[data-tema="escuro"] .menu-lista li a {
+    color: var(--cor-texto);
+}
+
+body[data-tema="escuro"] .cartao,
+body[data-tema="escuro"] .seccao--clara {
+    background-color: #374151;
+}
+
+body[data-tema="escuro"] .heroi {
+    background: linear-gradient(135deg, #1F2937 0%, #111827 100%);
+}
+
+body[data-tema="escuro"] .faq-item[open] .faq-pergunta {
+    background-color: #4B5563;
+}
+
+body[data-tema="escuro"] .formulario__campo {
+    background-color: #4B5563;
+    color: var(--cor-texto);
+    border-color: #6B7280;
+}
+
+body[data-tema="escuro"] .formulario__campo::placeholder {
+    color: #9CA3AF;
+}
+
+body[data-tema="escuro"] #rodape-principal {
+    background-color: #030712;
+}
+
+/* Transição suave entre temas */
+body,
+#cabecalho-principal,
+.cartao,
+.formulario__campo,
+.seccao {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ============================================================
+   2. BOTÃO DE ALTERNAR TEMA (Modo Escuro)
+   Circulo no cabeçalho, ao lado do menu.
+   ============================================================ */
+.botao-modo-escuro {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--cor-primaria);
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transicao-media);
+    padding: 0;
+    margin-right: var(--espaco-medio);
+}
+
+.botao-modo-escuro:hover {
+    background-color: var(--cor-primaria);
+    transform: rotate(15deg);
+}
+
+body[data-tema="escuro"] .botao-modo-escuro {
+    border-color: #F59E0B;
+    color: #F59E0B;
+}
+
+body[data-tema="escuro"] .botao-modo-escuro:hover {
+    background-color: #F59E0B;
+    color: #1F2937;
+}
+
+@media (max-width: 968px) {
+    .botao-modo-escuro {
+        margin-right: var(--espaco-pequeno);
+        width: 36px;
+        height: 36px;
+        font-size: 1rem;
+    }
+}
+
+/* ============================================================
+   3. BOTÃO VOLTAR AO TOPO
+   Fixo no canto inferior direito, aparece com scroll.
+   ============================================================ */
+.botao-voltar-topo {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    font-weight: 700;
+    box-shadow: var(--sombra-media);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao-voltar-topo.visivel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.botao-voltar-topo:hover {
+    background-color: var(--cor-primaria-escura);
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-forte);
+}
+
+@media (max-width: 600px) {
+    .botao-voltar-topo {
+        bottom: 15px;
+        right: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 1.25rem;
+    }
+}
+
+/* ============================================================
+   4. CARROSSEL / SLIDER
+   Container com slides absolutos que se sobrepõem.
+   ============================================================ */
+.carrossel {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    outline: none;
+}
+
+.carrossel__viewport {
+    position: relative;
+    min-height: 320px;
+    overflow: hidden;
+    border-radius: var(--borda-raio-grande);
+}
+
+.carrossel__slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateX(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+    padding: var(--espaco-grande);
+}
+
+.carrossel__slide--ativo {
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    position: relative;
+}
+
+/* Botões de navegação */
+.carrossel__botao {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: var(--cor-branca);
+    color: var(--cor-primaria);
+    border: 2px solid var(--cor-primaria);
+    font-size: 1.25rem;
+    cursor: pointer;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transicao-rapida);
+    box-shadow: var(--sombra-suave);
+}
+
+.carrossel__botao:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carrossel__botao--anterior {
+    left: -22px;
+}
+
+.carrossel__botao--seguinte {
+    right: -22px;
+}
+
+/* Indicadores (bolinhas) */
+.carrossel__indicadores {
+    display: flex;
+    justify-content: center;
+    gap: var(--espaco-pequeno);
+    margin-top: var(--espaco-medio);
+}
+
+.carrossel__indicador {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--cor-cinzenta);
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: var(--transicao-rapida);
+}
+
+.carrossel__indicador:hover {
+    background-color: var(--cor-cinzenta-escura);
+}
+
+.carrossel__indicador--ativo {
+    background-color: var(--cor-primaria);
+    width: 30px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .carrossel__botao--anterior {
+        left: 5px;
+    }
+    .carrossel__botao--seguinte {
+        right: 5px;
+    }
+    .carrossel__viewport {
+        min-height: 400px;
+    }
+}
+
+/* ============================================================
+   5. MAPA (Google Maps embed)
+   ============================================================ */
+.mapa-google {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    margin-top: var(--espaco-medio);
+}
+
+@media (max-width: 600px) {
+    .mapa-google {
+        height: 280px;
+    }
+}
+
+/* ============================================================
+   6. MENSAGENS DE ERRO E SUCESSO NOS FORMULÁRIOS
+   ============================================================ */
+.formulario__campo--erro {
+    border-color: var(--cor-erro) !important;
+    background-color: rgba(239, 68, 68, 0.05);
+}
+
+.formulario__campo--erro:focus {
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+}
+
+.formulario__erro {
+    display: block;
+    color: var(--cor-erro);
+    font-size: 0.875rem;
+    margin-top: var(--espaco-pequeno);
+    animation: erro-aparecer 0.3s ease;
+}
+
+.formulario__erro::before {
+    content: '⚠ ';
+    font-weight: 700;
+}
+
+@keyframes erro-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.formulario__sucesso {
+    background-color: rgba(16, 185, 129, 0.1);
+    border-left: 4px solid var(--cor-sucesso);
+    color: #065F46;
+    padding: var(--espaco-medio);
+    border-radius: var(--borda-raio);
+    margin-bottom: var(--espaco-medio);
+    font-weight: 600;
+    animation: sucesso-aparecer 0.4s ease;
+    transition: opacity 0.4s ease;
+}
+
+@keyframes sucesso-aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body[data-tema="escuro"] .formulario__sucesso {
+    background-color: rgba(16, 185, 129, 0.2);
+    color: #6EE7B7;
+}
+
+/* ============================================================
+   7. BOTÕES DE PARTILHA EM REDES SOCIAIS
+   ============================================================ */
+.partilhar-redes {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-pequeno);
+    margin: var(--espaco-medio) 0;
+    flex-wrap: wrap;
+}
+
+.partilhar-redes__titulo {
+    font-weight: 600;
+    color: var(--cor-texto);
+    margin: 0;
+    margin-right: var(--espaco-pequeno);
+}
+
+.botao-partilhar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.4rem 0.875rem;
+    border-radius: 20px;
+    background-color: var(--cor-branca);
+    color: var(--cor-texto);
+    text-decoration: none;
+    border: 1px solid var(--cor-cinzenta);
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: var(--transicao-rapida);
+    font-family: var(--fonte-titulos);
+}
+
+.botao-partilhar:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-suave);
+}
+
+.botao-partilhar[data-partilhar="facebook"]:hover {
+    background-color: #1877F2;
+    color: var(--cor-branca);
+    border-color: #1877F2;
+}
+
+.botao-partilhar[data-partilhar="whatsapp"]:hover {
+    background-color: #25D366;
+    color: var(--cor-branca);
+    border-color: #25D366;
+}
+
+.botao-partilhar[data-partilhar="twitter"]:hover {
+    background-color: #1DA1F2;
+    color: var(--cor-branca);
+    border-color: #1DA1F2;
+}
+
+.botao-partilhar[data-partilhar="linkedin"]:hover {
+    background-color: #0A66C2;
+    color: var(--cor-branca);
+    border-color: #0A66C2;
+}
+
+/* ============================================================
+   8. ANIMAÇÃO DE APARIÇÃO AO SCROLL
+   ============================================================ */
+.seccao,
+.cartao {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.seccao.aparecer,
+.cartao.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Prevenir que a primeira secção fique escondida sem JS */
+.no-js .seccao,
+.no-js .cartao {
+    opacity: 1;
+    transform: none;
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80" width="240" height="80">
+    <!-- Coração estilizado com mãos -->
+    <g transform="translate(8, 14)">
+        <!-- Fundo circular -->
+        <circle cx="26" cy="26" r="26" fill="#E8743B"/>
+        <!-- Coração branco -->
+        <path d="M 26 40 C 14 30, 10 22, 14 16 C 18 10, 26 14, 26 20 C 26 14, 34 10, 38 16 C 42 22, 38 30, 26 40 Z"
+              fill="#FFFFFF"/>
+        <!-- Mão pequena dentro -->
+        <circle cx="26" cy="24" r="3" fill="#2E8B57"/>
+    </g>
+    <!-- Texto DoaJá -->
+    <text x="72" y="42" font-family="Poppins, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#E8743B">Doa</text>
+    <text x="138" y="42" font-family="Poppins, Segoe UI, sans-serif" font-size="28" font-weight="800" fill="#2E8B57">Já</text>
+    <!-- Slogan -->
+    <text x="72" y="60" font-family="Open Sans, Segoe UI, sans-serif" font-size="10" font-weight="400" fill="#4B5563">Doar é amar • Benguela</text>
+</svg>

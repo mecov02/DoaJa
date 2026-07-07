@@ -1,0 +1,195 @@
+/* ================================================
+   DoaJá - Rodapé (Footer)
+   Contém colunas de informação, links rápidos,
+   contactos, redes sociais e direitos de autor.
+   ================================================ */
+
+#rodape-principal {
+    background-color: var(--cor-texto);
+    color: var(--cor-creme);
+    padding: var(--espaco-extra) 0 var(--espaco-medio);
+    margin-top: var(--espaco-extra);
+}
+
+.rodape-container {
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+    padding: 0 var(--espaco-medio);
+}
+
+.rodape-conteudo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-grande);
+    margin-bottom: var(--espaco-grande);
+}
+
+.rodape-coluna h4 {
+    color: var(--cor-branca);
+    font-size: 1.1rem;
+    margin-bottom: var(--espaco-medio);
+    position: relative;
+    padding-bottom: var(--espaco-pequeno);
+}
+
+.rodape-coluna h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 3px;
+    background-color: var(--cor-primaria);
+    border-radius: 2px;
+}
+
+.rodape-coluna p,
+.rodape-coluna li {
+    color: var(--cor-cinzenta);
+    font-size: 0.95rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.rodape-coluna ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.rodape-coluna li a {
+    color: var(--cor-cinzenta);
+    transition: var(--transicao-rapida);
+    display: inline-block;
+}
+
+.rodape-coluna li a:hover {
+    color: var(--cor-primaria);
+    transform: translateX(4px);
+}
+
+/* ---------- Coluna sobre ---------- */
+.rodape-sobre__logo {
+    font-family: var(--fonte-titulos);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espaco-medio);
+}
+
+.rodape-sobre__logo span {
+    color: var(--cor-secundaria);
+}
+
+/* ---------- Coluna contactos ---------- */
+.rodape-contactos li {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espaco-pequeno);
+    margin-bottom: var(--espaco-medio);
+}
+
+.rodape-contactos__icone {
+    color: var(--cor-primaria);
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+/* ---------- Coluna redes sociais ---------- */
+.redes-sociais {
+    display: flex;
+    gap: var(--espaco-pequeno);
+    margin-top: var(--espaco-medio);
+}
+
+.redes-sociais a {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cor-creme);
+    transition: var(--transicao-media);
+}
+
+.redes-sociais a:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    transform: translateY(-3px);
+}
+
+.redes-sociais svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* ---------- Newsletter no rodapé ---------- */
+.rodape-newsletter__campo {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--cor-branca);
+    border-radius: var(--borda-raio);
+    margin-bottom: var(--espaco-pequeno);
+    font-family: var(--fonte-corpo);
+}
+
+.rodape-newsletter__campo::placeholder {
+    color: var(--cor-cinzenta-escura);
+}
+
+.rodape-newsletter__campo:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+}
+
+.rodape-newsletter__botao {
+    width: 100%;
+    padding: 0.6rem;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border: none;
+    border-radius: var(--borda-raio);
+    font-family: var(--fonte-titulos);
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transicao-rapida);
+}
+
+.rodape-newsletter__botao:hover {
+    background-color: var(--cor-primaria-escura);
+}
+
+/* ---------- Direitos de autor ---------- */
+.rodape-direitos {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: var(--espaco-medio);
+    text-align: center;
+    color: var(--cor-cinzenta);
+    font-size: 0.875rem;
+}
+
+.rodape-direitos p {
+    margin: 0;
+    color: var(--cor-cinzenta);
+}
+
+.rodape-direitos a {
+    color: var(--cor-primaria);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .rodape-conteudo {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    .rodape-conteudo {
+        grid-template-columns: 1fr;
+        gap: var(--espaco-grande);
+    }
+}

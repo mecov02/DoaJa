@@ -1,0 +1,76 @@
+/* ================================================
+   DoaJá - Estilos para páginas legais
+   (Política de Privacidade e Termos e Condições)
+   ================================================ */
+
+.documento-legal {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: var(--cor-branca);
+    padding: var(--espaco-extra);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+}
+
+.documento-legal h2 {
+    font-size: 1.5rem;
+    color: var(--cor-primaria);
+    margin-top: var(--espaco-grande);
+    margin-bottom: var(--espaco-medio);
+    padding-bottom: var(--espaco-pequeno);
+    border-bottom: 2px solid var(--cor-creme-escuro);
+}
+
+.documento-legal h2:first-of-type {
+    margin-top: 0;
+}
+
+.documento-legal h3 {
+    font-size: 1.2rem;
+    margin-top: var(--espaco-medio);
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto);
+}
+
+.documento-legal p {
+    color: var(--cor-texto-claro);
+    line-height: 1.8;
+    margin-bottom: var(--espaco-medio);
+}
+
+.documento-legal ul,
+.documento-legal ol {
+    margin-bottom: var(--espaco-medio);
+    margin-left: var(--espaco-grande);
+}
+
+.documento-legal li {
+    color: var(--cor-texto-claro);
+    line-height: 1.7;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.documento-legal strong {
+    color: var(--cor-texto);
+    font-weight: 600;
+}
+
+.documento-legal a {
+    color: var(--cor-primaria);
+    text-decoration: underline;
+}
+
+.documento-legal a:hover {
+    color: var(--cor-primaria-escura);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 600px) {
+    .documento-legal {
+        padding: var(--espaco-medio);
+    }
+
+    .documento-legal h2 {
+        font-size: 1.25rem;
+    }
+}

@@ -1,0 +1,202 @@
+/* ================================================
+   DoaJá - Cabeçalho (Header) + Menu de navegação
+   Inclui logo, menu desktop e menu hambúrguer mobile
+   feito apenas com CSS (truque do checkbox).
+   ================================================ */
+
+#cabecalho-principal {
+    background-color: var(--cor-branca);
+    box-shadow: var(--sombra-suave);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+}
+
+.cabecalho-container {
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+    padding: var(--espaco-medio);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* ---------- Logo ---------- */
+.logo-link {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-pequeno);
+    text-decoration: none;
+}
+
+.logo {
+    height: 50px;
+    width: auto;
+}
+
+.logo-texto {
+    font-family: var(--fonte-titulos);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--cor-primaria);
+}
+
+.logo-texto span {
+    color: var(--cor-secundaria);
+}
+
+/* ---------- Menu (desktop) ---------- */
+.menu-principal {
+    display: flex;
+    align-items: center;
+}
+
+.menu-lista {
+    list-style: none;
+    display: flex;
+    gap: var(--espaco-grande);
+    margin: 0;
+    align-items: center;
+}
+
+.menu-lista li a {
+    color: var(--cor-texto);
+    font-weight: 500;
+    font-family: var(--fonte-titulos);
+    position: relative;
+    padding: 0.5rem 0;
+    transition: var(--transicao-rapida);
+}
+
+.menu-lista li a:hover,
+.menu-lista li a.ativo {
+    color: var(--cor-primaria);
+}
+
+.menu-lista li a:not(.botao-cta)::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--cor-primaria);
+    transition: var(--transicao-rapida);
+}
+
+.menu-lista li a:not(.botao-cta):hover::after,
+.menu-lista li a.ativo:not(.botao-cta)::after {
+    width: 100%;
+}
+
+.botao-cta {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca) !important;
+    padding: 0.5rem 1.25rem !important;
+    border-radius: var(--borda-raio);
+    transition: var(--transicao-media);
+}
+
+.botao-cta:hover {
+    background-color: var(--cor-primaria-escura);
+    color: var(--cor-branca) !important;
+    transform: translateY(-2px);
+}
+
+/* ---------- Hambúrguer (mobile) ---------- */
+.menu-toggle {
+    display: none;
+}
+
+.menu-hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 0.5rem;
+    background: transparent;
+    border: none;
+}
+
+.menu-hamburger span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: var(--cor-texto);
+    border-radius: 2px;
+    transition: var(--transicao-media);
+}
+
+/* ---------- Responsivo: tablet e mobile ---------- */
+@media (max-width: 968px) {
+    .menu-hamburger {
+        display: flex;
+        z-index: 101;
+    }
+
+    .menu-principal {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background-color: var(--cor-branca);
+        box-shadow: var(--sombra-forte);
+        transition: right 0.3s ease;
+        padding: 5rem var(--espaco-grande) var(--espaco-grande);
+        overflow-y: auto;
+    }
+
+    .menu-lista {
+        flex-direction: column;
+        gap: var(--espaco-medio);
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .menu-lista li {
+        width: 100%;
+    }
+
+    .menu-lista li a {
+        display: block;
+        padding: var(--espaco-pequeno) 0;
+        width: 100%;
+        font-size: 1.1rem;
+    }
+
+    .botao-cta {
+        display: inline-block;
+        margin-top: var(--espaco-medio);
+    }
+
+    /* Quando o checkbox está marcado, o menu abre */
+    .menu-toggle:checked ~ .menu-principal {
+        right: 0;
+    }
+
+    /* Anima o hambúrguer para X */
+    .menu-toggle:checked ~ .menu-hamburger span:nth-child(1) {
+        transform: rotate(45deg) translate(6px, 6px);
+    }
+
+    .menu-toggle:checked ~ .menu-hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked ~ .menu-hamburger span:nth-child(3) {
+        transform: rotate(-45deg) translate(6px, -6px);
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        height: 40px;
+    }
+
+    .logo-texto {
+        font-size: 1.25rem;
+    }
+}

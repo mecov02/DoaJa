@@ -1,0 +1,437 @@
+/* ================================================
+   DoaJá - Folha de estilo GLOBAL
+   Variáveis, reset, tipografia, utilitários e
+   componentes partilhados por todas as páginas.
+   ================================================ */
+
+/* ---------- 1. Variáveis (cores, fontes, espaçamentos) ---------- */
+:root {
+    /* Cores principais */
+    --cor-primaria: #E8743B;
+    --cor-primaria-escura: #C45A24;
+    --cor-secundaria: #2E8B57;
+    --cor-secundaria-escura: #1F6B40;
+    --cor-creme: #FFF8F0;
+    --cor-creme-escuro: #F5E9D7;
+    --cor-texto: #1F2937;
+    --cor-texto-claro: #4B5563;
+    --cor-branca: #FFFFFF;
+    --cor-cinzenta: #E5E7EB;
+    --cor-cinzenta-escura: #9CA3AF;
+    --cor-sucesso: #10B981;
+    --cor-aviso: #F59E0B;
+    --cor-erro: #EF4444;
+
+    /* Tipografia */
+    --fonte-titulos: 'Poppins', 'Segoe UI', sans-serif;
+    --fonte-corpo: 'Open Sans', 'Segoe UI', sans-serif;
+
+    /* Espaçamentos */
+    --espaco-pequeno: 0.5rem;
+    --espaco-medio: 1rem;
+    --espaco-grande: 2rem;
+    --espaco-extra: 4rem;
+
+    /* Bordas e sombras */
+    --borda-raio: 8px;
+    --borda-raio-grande: 16px;
+    --sombra-suave: 0 2px 8px rgba(0, 0, 0, 0.08);
+    --sombra-media: 0 4px 16px rgba(0, 0, 0, 0.12);
+    --sombra-forte: 0 8px 32px rgba(0, 0, 0, 0.18);
+
+    /* Transições */
+    --transicao-rapida: all 0.2s ease;
+    --transicao-media: all 0.3s ease;
+
+    /* Larguras */
+    --largura-maxima: 1200px;
+}
+
+/* ---------- 2. Reset universal ---------- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    font-family: var(--fonte-corpo);
+    color: var(--cor-texto);
+    background-color: var(--cor-creme);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ---------- 3. Tipografia ---------- */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--fonte-titulos);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--cor-texto);
+    margin-bottom: var(--espaco-medio);
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.1rem; }
+h6 { font-size: 1rem; }
+
+p {
+    margin-bottom: var(--espaco-medio);
+    color: var(--cor-texto-claro);
+}
+
+a {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    transition: var(--transicao-rapida);
+}
+
+a:hover {
+    color: var(--cor-primaria-escura);
+}
+
+ul, ol {
+    margin-left: var(--espaco-grande);
+    margin-bottom: var(--espaco-medio);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- 4. Layout principal ---------- */
+main {
+    flex: 1;
+}
+
+.container {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+    padding: 0 var(--espaco-medio);
+}
+
+.seccao {
+    padding: var(--espaco-extra) 0;
+}
+
+.seccao--clara {
+    background-color: var(--cor-branca);
+}
+
+.seccao--escura {
+    background-color: var(--cor-creme-escuro);
+}
+
+.seccao--primaria {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+.seccao--primaria h1,
+.seccao--primaria h2,
+.seccao--primaria h3,
+.seccao--primaria p {
+    color: var(--cor-branca);
+}
+
+/* ---------- 5. Títulos de secção ---------- */
+.titulo-seccao {
+    text-align: center;
+    margin-bottom: var(--espaco-grande);
+}
+
+.titulo-seccao__pretitulo {
+    color: var(--cor-primaria);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.875rem;
+    display: block;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.titulo-seccao__principal {
+    font-size: 2.25rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.titulo-seccao__subtitulo {
+    color: var(--cor-texto-claro);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ---------- 6. Botões ---------- */
+.botao {
+    display: inline-block;
+    padding: 0.75rem 1.75rem;
+    border: 2px solid transparent;
+    border-radius: var(--borda-raio);
+    font-family: var(--fonte-titulos);
+    font-weight: 600;
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transicao-media);
+    font-size: 1rem;
+}
+
+.botao-principal {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border-color: var(--cor-primaria);
+}
+
+.botao-principal:hover {
+    background-color: var(--cor-primaria-escura);
+    border-color: var(--cor-primaria-escura);
+    color: var(--cor-branca);
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-media);
+}
+
+.botao-secundario {
+    background-color: transparent;
+    color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+}
+
+.botao-secundario:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    transform: translateY(-2px);
+}
+
+.botao-verde {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    border-color: var(--cor-secundaria);
+}
+
+.botao-verde:hover {
+    background-color: var(--cor-secundaria-escura);
+    border-color: var(--cor-secundaria-escura);
+    color: var(--cor-branca);
+    transform: translateY(-2px);
+}
+
+.botao-branco {
+    background-color: var(--cor-branca);
+    color: var(--cor-primaria);
+    border-color: var(--cor-branca);
+}
+
+.botao-branco:hover {
+    background-color: var(--cor-creme);
+    color: var(--cor-primaria-escura);
+    transform: translateY(-2px);
+}
+
+/* ---------- 7. Cartões (cards) ---------- */
+.cartao {
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-raio-grande);
+    padding: var(--espaco-grande);
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+}
+
+.cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.cartao__icone {
+    width: 60px;
+    height: 60px;
+    background-color: var(--cor-creme-escuro);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--espaco-medio);
+    font-size: 1.75rem;
+    color: var(--cor-primaria);
+}
+
+.cartao__titulo {
+    font-size: 1.25rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.cartao__texto {
+    color: var(--cor-texto-claro);
+    font-size: 0.95rem;
+}
+
+/* ---------- 8. Grids ---------- */
+.grid {
+    display: grid;
+    gap: var(--espaco-grande);
+}
+
+.grid--2 { grid-template-columns: repeat(2, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+
+/* ---------- 9. Formulários ---------- */
+.formulario {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.formulario__grupo {
+    margin-bottom: var(--espaco-medio);
+}
+
+.formulario__etiqueta {
+    display: block;
+    font-weight: 600;
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto);
+}
+
+.formulario__campo {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 2px solid var(--cor-cinzenta);
+    border-radius: var(--borda-raio);
+    font-family: var(--fonte-corpo);
+    font-size: 1rem;
+    transition: var(--transicao-rapida);
+    background-color: var(--cor-branca);
+}
+
+.formulario__campo:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(232, 116, 59, 0.15);
+}
+
+textarea.formulario__campo {
+    resize: vertical;
+    min-height: 120px;
+}
+
+select.formulario__campo {
+    cursor: pointer;
+}
+
+.formulario__erro {
+    color: var(--cor-erro);
+    font-size: 0.875rem;
+    margin-top: var(--espaco-pequeno);
+}
+
+.formulario__ajuda {
+    color: var(--cor-texto-claro);
+    font-size: 0.875rem;
+    margin-top: var(--espaco-pequeno);
+}
+
+/* ---------- 10. Migalhas de pão (breadcrumb) ---------- */
+.migalhas {
+    background-color: var(--cor-creme-escuro);
+    padding: var(--espaco-medio) 0;
+    margin-bottom: 0;
+}
+
+.migalhas__lista {
+    list-style: none;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-pequeno);
+}
+
+.migalhas__item {
+    color: var(--cor-texto-claro);
+}
+
+.migalhas__item:not(:last-child)::after {
+    content: '›';
+    margin-left: var(--espaco-pequeno);
+    color: var(--cor-cinzenta-escura);
+}
+
+.migalhas__item a {
+    color: var(--cor-primaria);
+}
+
+/* ---------- 11. Banner de página interna ---------- */
+.banner-pagina {
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-primaria-escura) 100%);
+    color: var(--cor-branca);
+    padding: var(--espaco-extra) 0;
+    text-align: center;
+}
+
+.banner-pagina__titulo {
+    color: var(--cor-branca);
+    font-size: 2.75rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.banner-pagina__subtitulo {
+    color: var(--cor-creme);
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* ---------- 12. Utilitários ---------- */
+.texto-centro { text-align: center; }
+.texto-esquerda { text-align: left; }
+.texto-direita { text-align: right; }
+
+.margem-topo-pequena { margin-top: var(--espaco-pequeno); }
+.margem-topo-media { margin-top: var(--espaco-medio); }
+.margem-topo-grande { margin-top: var(--espaco-grande); }
+
+.margem-baixo-pequena { margin-bottom: var(--espaco-pequeno); }
+.margem-baixo-media { margin-bottom: var(--espaco-medio); }
+.margem-baixo-grande { margin-bottom: var(--espaco-grande); }
+
+.escondido { display: none; }
+.visivel-mobile { display: none; }
+
+/* ---------- 13. Acessibilidade ---------- */
+.visualmente-escondido {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+    outline: 3px solid rgba(232, 116, 59, 0.4);
+    outline-offset: 2px;
+}

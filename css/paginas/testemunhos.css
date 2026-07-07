@@ -1,0 +1,127 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Testemunhos
+   ================================================ */
+
+.testemunhos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaco-grande);
+}
+
+.testemunho-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    position: relative;
+    transition: var(--transicao-media);
+    border-top: 4px solid var(--cor-primaria);
+}
+
+.testemunho-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.testemunho-cartao__aspas {
+    font-family: var(--fonte-titulos);
+    font-size: 4rem;
+    color: var(--cor-creme-escuro);
+    line-height: 1;
+    display: block;
+    margin-bottom: -1.5rem;
+}
+
+.testemunho-cartao__texto {
+    font-style: italic;
+    color: var(--cor-texto);
+    margin-bottom: var(--espaco-medio);
+    line-height: 1.7;
+}
+
+.testemunho-cartao__autor {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-medio);
+    padding-top: var(--espaco-medio);
+    border-top: 1px solid var(--cor-cinzenta);
+}
+
+.testemunho-cartao__foto {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.testemunho-cartao__autor strong {
+    display: block;
+    color: var(--cor-texto);
+    font-family: var(--fonte-titulos);
+    margin-bottom: 2px;
+}
+
+.testemunho-cartao__autor span {
+    font-size: 0.875rem;
+    color: var(--cor-texto-claro);
+}
+
+.testemunho-cartao__estrelas {
+    color: var(--cor-aviso);
+    margin-top: var(--espaco-pequeno);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+/* ---------- História Destaque ---------- */
+.historia-destaque {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.historia-destaque__foto {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto var(--espaco-medio);
+    border: 5px solid var(--cor-branca);
+    box-shadow: var(--sombra-media);
+}
+
+.historia-destaque h2 {
+    color: var(--cor-branca);
+    font-style: italic;
+    margin-bottom: var(--espaco-medio);
+}
+
+.historia-destaque p {
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: var(--espaco-medio);
+}
+
+.historia-destaque__autor {
+    color: var(--cor-branca);
+    font-weight: 600;
+    font-family: var(--fonte-titulos);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .testemunhos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .testemunhos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .historia-destaque h2 {
+        font-size: 1.35rem;
+    }
+}

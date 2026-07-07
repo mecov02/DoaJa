@@ -1,0 +1,182 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Sobre Nós
+   ================================================ */
+
+/* ---------- História ---------- */
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-extra);
+    align-items: center;
+}
+
+.historia-texto h2 {
+    margin-bottom: var(--espaco-medio);
+}
+
+.historia-imagem img {
+    width: 100%;
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-media);
+}
+
+/* ---------- Missão, Visão, Valores ---------- */
+.mvv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaco-grande);
+}
+
+.mvv-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    text-align: center;
+    transition: var(--transicao-media);
+}
+
+.mvv-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.mvv-cartao__icone {
+    font-size: 3rem;
+    margin-bottom: var(--espaco-medio);
+}
+
+.mvv-cartao h3 {
+    color: var(--cor-primaria);
+    font-size: 1.5rem;
+    margin-bottom: var(--espaco-medio);
+}
+
+.lista-valores {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+.lista-valores li {
+    padding: var(--espaco-pequeno) 0;
+    padding-left: 1.75rem;
+    position: relative;
+    color: var(--cor-texto-claro);
+    border-bottom: 1px solid var(--cor-cinzenta);
+}
+
+.lista-valores li:last-child {
+    border-bottom: none;
+}
+
+.lista-valores li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    top: var(--espaco-pequeno);
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+/* ---------- Equipa ---------- */
+.equipa-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-grande);
+}
+
+.equipa-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    text-align: center;
+    transition: var(--transicao-media);
+}
+
+.equipa-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.equipa-cartao__foto {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto var(--espaco-medio);
+    border: 4px solid var(--cor-creme-escuro);
+}
+
+.equipa-cartao__nome {
+    font-size: 1.15rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.equipa-cartao__cargo {
+    display: block;
+    color: var(--cor-primaria);
+    font-weight: 600;
+    margin-bottom: var(--espaco-pequeno);
+    font-size: 0.9rem;
+}
+
+.equipa-cartao__bio {
+    font-size: 0.9rem;
+    color: var(--cor-texto-claro);
+}
+
+/* ---------- Números ---------- */
+.numeros-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-grande);
+    text-align: center;
+}
+
+.numero-grande {
+    display: block;
+    font-family: var(--fonte-titulos);
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--cor-branca);
+    line-height: 1;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.numeros-grid span {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .historia-grid {
+        grid-template-columns: 1fr;
+        gap: var(--espaco-grande);
+    }
+
+    .mvv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .equipa-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .numeros-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .equipa-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .numero-grande {
+        font-size: 2.25rem;
+    }
+}

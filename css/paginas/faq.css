@@ -1,0 +1,126 @@
+/* ================================================
+   DoaJá - Estilos específicos da página FAQ
+   Accordion implementado apenas com <details>/<summary>
+   ================================================ */
+
+.faq-conteudo {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-categoria-titulo {
+    font-size: 1.5rem;
+    color: var(--cor-primaria);
+    margin-bottom: var(--espaco-medio);
+    padding-bottom: var(--espaco-pequeno);
+    border-bottom: 3px solid var(--cor-creme-escuro);
+}
+
+.faq-item {
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-raio);
+    margin-bottom: var(--espaco-pequeno);
+    box-shadow: var(--sombra-suave);
+    overflow: hidden;
+    transition: var(--transicao-media);
+}
+
+.faq-item:hover {
+    box-shadow: var(--sombra-media);
+}
+
+.faq-pergunta {
+    padding: var(--espaco-medio);
+    font-family: var(--fonte-titulos);
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--cor-texto);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transicao-rapida);
+}
+
+/* Remove o triângulo padrão dos browsers */
+.faq-pergunta::-webkit-details-marker {
+    display: none;
+}
+
+.faq-pergunta::after {
+    content: '+';
+    font-size: 1.75rem;
+    color: var(--cor-primaria);
+    font-weight: 300;
+    transition: transform 0.3s ease;
+    margin-left: var(--espaco-medio);
+    flex-shrink: 0;
+}
+
+.faq-item[open] .faq-pergunta {
+    background-color: var(--cor-creme);
+    color: var(--cor-primaria);
+}
+
+.faq-item[open] .faq-pergunta::after {
+    transform: rotate(45deg);
+}
+
+.faq-resposta {
+    padding: 0 var(--espaco-medio) var(--espaco-medio);
+    color: var(--cor-texto-claro);
+    line-height: 1.7;
+    animation: faq-abrir 0.3s ease;
+}
+
+@keyframes faq-abrir {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.faq-resposta ul,
+.faq-resposta ol {
+    margin-left: 1.5rem;
+    margin-top: var(--espaco-pequeno);
+}
+
+.faq-resposta li {
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto-claro);
+}
+
+.faq-resposta p {
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.faq-resposta a {
+    color: var(--cor-primaria);
+    font-weight: 600;
+}
+
+.faq-resposta strong {
+    color: var(--cor-texto);
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 600px) {
+    .faq-pergunta {
+        font-size: 0.95rem;
+        padding: var(--espaco-medio) var(--espaco-pequeno);
+    }
+
+    .faq-resposta {
+        padding: 0 var(--espaco-pequeno) var(--espaco-medio);
+    }
+
+    .faq-categoria-titulo {
+        font-size: 1.25rem;
+    }
+}

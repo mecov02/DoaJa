@@ -1,0 +1,410 @@
+/* ================================================
+   DoaJá - Estilos específicos da Homepage (index.html)
+   ================================================ */
+
+/* ---------- Hero ---------- */
+.heroi {
+    background: linear-gradient(135deg, var(--cor-creme) 0%, var(--cor-creme-escuro) 100%);
+    padding: var(--espaco-extra) 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.heroi::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    background-color: rgba(232, 116, 59, 0.1);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.heroi::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    left: -80px;
+    width: 250px;
+    height: 250px;
+    background-color: rgba(46, 139, 87, 0.08);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.heroi__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-extra);
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.heroi__pretitulo {
+    display: inline-block;
+    background-color: rgba(232, 116, 59, 0.15);
+    color: var(--cor-primaria);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: var(--espaco-medio);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.heroi__titulo {
+    font-size: 3rem;
+    line-height: 1.15;
+    margin-bottom: var(--espaco-medio);
+}
+
+.heroi__titulo .destaque {
+    color: var(--cor-primaria);
+    position: relative;
+}
+
+.heroi__titulo .destaque::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background-color: rgba(46, 139, 87, 0.3);
+    z-index: -1;
+}
+
+.heroi__subtitulo {
+    font-size: 1.15rem;
+    margin-bottom: var(--espaco-grande);
+    color: var(--cor-texto-claro);
+}
+
+.heroi__botoes {
+    display: flex;
+    gap: var(--espaco-medio);
+    flex-wrap: wrap;
+}
+
+.heroi__imagem img {
+    width: 100%;
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-forte);
+}
+
+/* ---------- Impacto (estatísticas) ---------- */
+.impacto-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-grande);
+    text-align: center;
+}
+
+.impacto-cartao {
+    padding: var(--espaco-medio);
+    border-right: 1px solid var(--cor-cinzenta);
+}
+
+.impacto-cartao:last-child {
+    border-right: none;
+}
+
+.impacto-cartao__numero {
+    display: block;
+    font-family: var(--fonte-titulos);
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--cor-primaria);
+    line-height: 1;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.impacto-cartao__rotulo {
+    color: var(--cor-texto-claro);
+    font-weight: 500;
+}
+
+/* ---------- Como Funciona (passos) ---------- */
+.passos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espaco-grande);
+    position: relative;
+}
+
+.passo-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    position: relative;
+    transition: var(--transicao-media);
+}
+
+.passo-cartao:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra-media);
+}
+
+.passo-cartao__numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+    border-radius: 50%;
+    font-family: var(--fonte-titulos);
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: var(--espaco-medio);
+    box-shadow: 0 6px 16px rgba(232, 116, 59, 0.3);
+}
+
+.passo-cartao__titulo {
+    font-size: 1.35rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.passo-cartao__texto {
+    color: var(--cor-texto-claro);
+}
+
+/* ---------- Tipos de Doação ---------- */
+.tipos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--espaco-grande);
+}
+
+.tipo-cartao {
+    background-color: var(--cor-branca);
+    border-radius: var(--borda-raio-grande);
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+}
+
+.tipo-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.tipo-cartao__imagem {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.tipo-cartao__conteudo {
+    padding: var(--espaco-grande);
+}
+
+.tipo-cartao__conteudo h3 {
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.tipo-cartao__conteudo p {
+    margin-bottom: var(--espaco-medio);
+}
+
+/* ---------- Vantagens (Por que escolher) ---------- */
+.vantagens-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.vantagens-grid .cartao {
+    text-align: center;
+}
+
+.vantagens-grid .cartao__icone {
+    margin: 0 auto var(--espaco-medio);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* ---------- Testemunho Destaque ---------- */
+.testemunho-destaque {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.testemunho-destaque__aspas {
+    font-family: var(--fonte-titulos);
+    font-size: 6rem;
+    color: rgba(255, 255, 255, 0.3);
+    line-height: 1;
+    display: block;
+    margin-bottom: -2rem;
+}
+
+.testemunho-destaque__texto {
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--cor-branca);
+    margin-bottom: var(--espaco-grande);
+    line-height: 1.5;
+}
+
+.testemunho-destaque__autor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espaco-medio);
+}
+
+.testemunho-destaque__foto {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 3px solid var(--cor-branca);
+}
+
+.testemunho-destaque__autor > div {
+    text-align: left;
+}
+
+.testemunho-destaque__nome {
+    display: block;
+    color: var(--cor-branca);
+    font-family: var(--fonte-titulos);
+}
+
+.testemunho-destaque__cargo {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.9rem;
+}
+
+/* ---------- Instituições ---------- */
+.instituicoes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.instituicao-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+    border-top: 4px solid var(--cor-secundaria);
+}
+
+.instituicao-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.instituicao-cartao__logo {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto var(--espaco-medio);
+}
+
+.instituicao-cartao h4 {
+    font-size: 1.1rem;
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto);
+}
+
+.instituicao-cartao p {
+    font-size: 0.9rem;
+    color: var(--cor-texto-claro);
+    margin: 0;
+}
+
+/* ---------- CTA Final ---------- */
+.cta-final__subtitulo {
+    max-width: 600px;
+    margin: 0 auto var(--espaco-grande);
+    font-size: 1.15rem;
+}
+
+.cta-final__botoes {
+    display: flex;
+    gap: var(--espaco-medio);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* ---------- Responsivo Homepage ---------- */
+@media (max-width: 968px) {
+    .heroi__container {
+        grid-template-columns: 1fr;
+        gap: var(--espaco-grande);
+        text-align: center;
+    }
+
+    .heroi__titulo {
+        font-size: 2.25rem;
+    }
+
+    .heroi__botoes {
+        justify-content: center;
+    }
+
+    .impacto-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .impacto-cartao {
+        border-right: none;
+        border-bottom: 1px solid var(--cor-cinzenta);
+        padding-bottom: var(--espaco-medio);
+    }
+
+    .impacto-cartao:nth-child(2n) {
+        border-right: none;
+    }
+
+    .passos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tipos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .vantagens-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .instituicoes-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .heroi__titulo {
+        font-size: 1.875rem;
+    }
+
+    .heroi__pretitulo {
+        font-size: 0.75rem;
+    }
+
+    .impacto-cartao__numero {
+        font-size: 2.25rem;
+    }
+
+    .testemunho-destaque__texto {
+        font-size: 1.15rem;
+    }
+
+    .vantagens-grid,
+    .instituicoes-grid {
+        grid-template-columns: 1fr;
+    }
+}

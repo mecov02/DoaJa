@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DoaJá é uma plataforma de doação em Benguela, Angola, que liga doadores de alimentos e roupas a instituições de caridade locais. Faça a diferença hoje.">
+    <meta name="keywords" content="doação, doar, alimentos, roupas, caridade, Benguela, Angola, solidariedade, voluntariado">
+    <meta name="author" content="DoaJá">
+    <meta property="og:title" content="DoaJá - Doe alimentos e roupas em Benguela">
+    <meta property="og:description" content="A maior plataforma de doação de Benguela. Liga doadores a instituições de caridade que ajudam quem mais precisa.">
+    <meta property="og:type" content="website">
+
+    <title>DoaJá - Doe Alimentos e Roupas em Benguela | Doar é Amar</title>
+
+    <link rel="icon" type="image/svg+xml" href="imagens/logotipo/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/cabecalho.css">
+    <link rel="stylesheet" href="css/rodape.css">
+    <link rel="stylesheet" href="css/paginas/homepage.css">
+    <link rel="stylesheet" href="css/responsivo.css">
+    <link rel="stylesheet" href="css/modo-escuro.css">
+
+    <!-- Google Analytics (substituir G-XXXXXXXXXX pelo teu ID real) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+
+    <!-- ============ CABEÇALHO ============ -->
+    <header id="cabecalho-principal">
+        <div class="cabecalho-container">
+            <a href="index.html" class="logo-link" aria-label="Página inicial DoaJá">
+                <img src="imagens/logotipo/logo-doaja.svg" alt="Logótipo DoaJá" class="logo">
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Abrir menu de navegação">
+            <label for="menu-toggle" class="menu-hamburger" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </label>
+
+            <nav id="menu-principal" class="menu-principal" aria-label="Menu principal">
+                <ul class="menu-lista">
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="paginas/sobre-nos.html">Sobre Nós</a></li>
+                    <li><a href="paginas/servicos.html">Serviços</a></li>
+                    <li><a href="paginas/galeria.html">Galeria</a></li>
+                    <li><a href="paginas/blog.html">Blog</a></li>
+                    <li><a href="paginas/faq.html">FAQ</a></li>
+                    <li><a href="paginas/contactos.html" class="botao-cta">Doar Agora</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============ HERO ============ -->
+        <section id="seccao-heroi" class="heroi">
+            <div class="container heroi__container">
+                <div class="heroi__texto">
+                    <span class="heroi__pretitulo">Plataforma de doação solidária</span>
+                    <h1 class="heroi__titulo">Doe alimentos e roupas em <span class="destaque">Benguela</span>, transforme vidas hoje</h1>
+                    <p class="heroi__subtitulo">
+                        O DoaJá liga doadores como tu a instituições de caridade locais que ajudam famílias, crianças e idosos que mais precisam. Doar nunca foi tão simples.
+                    </p>
+                    <div class="heroi__botoes">
+                        <a href="paginas/servicos.html" class="botao botao-principal">Quero Doar</a>
+                        <a href="paginas/sobre-nos.html" class="botao botao-secundario">Saber Mais</a>
+                    </div>
+                </div>
+                <div class="heroi__imagem">
+                    <img src="imagens/banners/banner-homepage.svg" alt="Caixa de doações com coração simbolizando solidariedade">
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ESTATÍSTICAS DE IMPACTO ============ -->
+        <section id="seccao-impacto" class="seccao seccao--clara">
+            <div class="container">
+                <div class="impacto-grid">
+                    <div class="impacto-cartao">
+                        <strong class="impacto-cartao__numero">+2.500</strong>
+                        <span class="impacto-cartao__rotulo">Famílias apoiadas</span>
+                    </div>
+                    <div class="impacto-cartao">
+                        <strong class="impacto-cartao__numero">+15.000</strong>
+                        <span class="impacto-cartao__rotulo">Quilos de alimentos</span>
+                    </div>
+                    <div class="impacto-cartao">
+                        <strong class="impacto-cartao__numero">+8.000</strong>
+                        <span class="impacto-cartao__rotulo">Peças de roupa</span>
+                    </div>
+                    <div class="impacto-cartao">
+                        <strong class="impacto-cartao__numero">28</strong>
+                        <span class="impacto-cartao__rotulo">Instituições parceiras</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ COMO FUNCIONA ============ -->
+        <section id="seccao-como-funciona" class="seccao">
+            <div class="container">
+                <div class="titulo-seccao">
+                    <span class="titulo-seccao__pretitulo">Em apenas 3 passos</span>
+                    <h2 class="titulo-seccao__principal">Como Funciona o DoaJá</h2>
+                    <p class="titulo-seccao__subtitulo">
+                        Simplificámos o processo de doação para que possas ajudar quem precisa sem complicações.
+                    </p>
+                </div>
+
+                <div class="passos-grid">
+                    <div class="passo-cartao">
+                        <span class="passo-cartao__numero">1</span>
+                        <h3 class="passo-cartao__titulo">Escolhe o que doar</h3>
+                        <p class="passo-cartao__texto">
+                            Seleciona o tipo de doação que pretendes fazer: alimentos não perecíveis ou roupas em bom estado.
+                        </p>
+                    </div>
+
+                    <div class="passo-cartao">
+                        <span class="passo-cartao__numero">2</span>
+                        <h3 class="passo-cartao__titulo">Encontra uma instituição</h3>
+                        <p class="passo-cartao__texto">
+                            Vê a lista de instituições parceiras em Benguela e escolhe aquela que mais te toca o coração.
+                        </p>
+                    </div>
+
+                    <div class="passo-cartao">
+                        <span class="passo-cartao__numero">3</span>
+                        <h3 class="passo-cartao__titulo">Entrega ou agenda recolha</h3>
+                        <p class="passo-cartao__texto">
+                            Leva a tua doação ao ponto de entrega mais próximo ou agenda uma recolha gratuita em tua casa.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="texto-centro margem-topo-grande">
+                    <a href="paginas/servicos.html" class="botao botao-principal">Começar a Doar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TIPOS DE DOAÇÃO ============ -->
+        <section id="seccao-tipos-doacao" class="seccao seccao--escura">
+            <div class="container">
+                <div class="titulo-seccao">
+                    <span class="titulo-seccao__pretitulo">O que podes doar</span>
+                    <h2 class="titulo-seccao__principal">Tipos de Doação Aceites</h2>
+                </div>
+
+                <div class="tipos-grid">
+                    <article class="tipo-cartao">
+                        <img src="imagens/banners/imagem-doacao-alimentos.svg" alt="Caixa com alimentos não perecíveis" class="tipo-cartao__imagem">
+                        <div class="tipo-cartao__conteudo">
+                            <h3>Alimentos Não Perecíveis</h3>
+                            <p>Arroz, feijão, massa, óleo, açúcar, leite em pó, conservas e outros produtos com prazo de validade longo.</p>
+                            <a href="paginas/servicos.html" class="botao botao-verde">Doar Alimentos</a>
+                        </div>
+                    </article>
+
+                    <article class="tipo-cartao">
+                        <img src="imagens/banners/imagem-doacao-roupas.svg" alt="Roupas dobradas para doação" class="tipo-cartao__imagem">
+                        <div class="tipo-cartao__conteudo">
+                            <h3>Roupas e Calçado</h3>
+                            <p>Roupa em bom estado para adultos e crianças, sapatos, mantas, lençóis e outros têxteis úteis.</p>
+                            <a href="paginas/servicos.html" class="botao botao-principal">Doar Roupas</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ POR QUE ESCOLHER ============ -->
+        <section id="seccao-porque-escolher" class="seccao">
+            <div class="container">
+                <div class="titulo-seccao">
+                    <span class="titulo-seccao__pretitulo">Confiança e transparência</span>
+                    <h2 class="titulo-seccao__principal">Por Que Escolher o DoaJá</h2>
+                </div>
+
+                <div class="vantagens-grid">
+                    <div class="cartao">
+                        <div class="cartao__icone">✓</div>
+                        <h3 class="cartao__titulo">100% Transparente</h3>
+                        <p class="cartao__texto">Acompanha o destino da tua doação. Sabemos sempre quem recebeu, quando e quanto.</p>
+                    </div>
+
+                    <div class="cartao">
+                        <div class="cartao__icone">♥</div>
+                        <h3 class="cartao__titulo">Foco Local</h3>
+                        <p class="cartao__texto">As tuas doações ficam em Benguela, ajudando vizinhos e comunidades próximas.</p>
+                    </div>
+
+                    <div class="cartao">
+                        <div class="cartao__icone">⚡</div>
+                        <h3 class="cartao__titulo">Rápido e Simples</h3>
+                        <p class="cartao__texto">Em menos de 5 minutos podes agendar uma doação. Recolha gratuita disponível.</p>
+                    </div>
+
+                    <div class="cartao">
+                        <div class="cartao__icone">★</div>
+                        <h3 class="cartao__titulo">Instituições Verificadas</h3>
+                        <p class="cartao__texto">Todas as nossas instituições parceiras são verificadas e acompanhadas pela equipa DoaJá.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ TESTEMUNHO DESTAQUE ============ -->
+        <section id="seccao-testemunho-destaque" class="seccao seccao--primaria">
+            <div class="container">
+                <div class="testemunho-destaque">
+                    <span class="testemunho-destaque__aspas">"</span>
+                    <p class="testemunho-destaque__texto">
+                        Doar pelo DoaJá é tão fácil que toda a minha família participa. Sentimos orgulho em saber que estamos a ajudar diretamente famílias da nossa cidade.
+                    </p>
+                    <div class="testemunho-destaque__autor">
+                        <img src="imagens/testemunhos/avatar-pessoa.svg" alt="Foto de Maria Cassinda" class="testemunho-destaque__foto">
+                        <div>
+                            <strong class="testemunho-destaque__nome">Maria Cassinda</strong>
+                            <span class="testemunho-destaque__cargo">Doadora regular, Bairro da Praia</span>
+                        </div>
+                    </div>
+                    <a href="paginas/testemunhos.html" class="botao botao-branco margem-topo-grande">Ver Mais Testemunhos</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ INSTITUIÇÕES PARCEIRAS ============ -->
+        <section id="seccao-instituicoes" class="seccao">
+            <div class="container">
+                <div class="titulo-seccao">
+                    <span class="titulo-seccao__pretitulo">Trabalhamos com</span>
+                    <h2 class="titulo-seccao__principal">Instituições Parceiras em Benguela</h2>
+                    <p class="titulo-seccao__subtitulo">
+                        Mais de 28 instituições verificadas que recebem e distribuem as tuas doações.
+                    </p>
+                </div>
+
+                <div class="instituicoes-grid">
+                    <div class="instituicao-cartao">
+                        <img src="imagens/icones/icone-instituicao.svg" alt="Logótipo Lar da Esperança" class="instituicao-cartao__logo">
+                        <h4>Lar da Esperança da Catumbela</h4>
+                        <p>Apoia 80 crianças órfãs com alimentação e vestuário diário.</p>
+                    </div>
+
+                    <div class="instituicao-cartao">
+                        <img src="imagens/icones/icone-instituicao.svg" alt="Logótipo Centro Comunitário Lobito" class="instituicao-cartao__logo">
+                        <h4>Centro Comunitário do Lobito</h4>
+                        <p>Distribui cabazes mensais a 150 famílias carenciadas.</p>
+                    </div>
+
+                    <div class="instituicao-cartao">
+                        <img src="imagens/icones/icone-instituicao.svg" alt="Logótipo Casa dos Idosos" class="instituicao-cartao__logo">
+                        <h4>Casa dos Idosos de Benguela</h4>
+                        <p>Acolhe 60 idosos com necessidades de roupa quente e alimentos.</p>
+                    </div>
+
+                    <div class="instituicao-cartao">
+                        <img src="imagens/icones/icone-instituicao.svg" alt="Logótipo Missão São José" class="instituicao-cartao__logo">
+                        <h4>Missão São José</h4>
+                        <p>Atende 200 crianças em idade escolar do bairro do Cavaco.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CHAMADA FINAL (CTA) ============ -->
+        <section id="seccao-cta-final" class="seccao seccao--escura">
+            <div class="container texto-centro">
+                <h2>A tua ajuda faz a diferença</h2>
+                <p class="cta-final__subtitulo">
+                    Junta-te a centenas de doadores em Benguela. Cada quilo de arroz, cada peça de roupa conta.
+                </p>
+                <div class="cta-final__botoes">
+                    <a href="paginas/contactos.html" class="botao botao-principal">Quero Doar Agora</a>
+                    <a href="paginas/sobre-nos.html" class="botao botao-secundario">Conhecer o DoaJá</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer id="rodape-principal">
+        <div class="rodape-container">
+            <div class="rodape-conteudo">
+
+                <div class="rodape-coluna rodape-sobre">
+                    <div class="rodape-sobre__logo">Doa<span>Já</span></div>
+                    <p>Plataforma de doação solidária em Benguela. Ligamos doadores generosos a instituições de caridade que transformam vidas todos os dias.</p>
+                    <div class="redes-sociais">
+                        <a href="#" aria-label="Facebook DoaJá" title="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram DoaJá" title="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.2.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1.1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1.1-.4 2.2-.4 1.2-.1 1.6-.1 4.8-.1zm0 2c-3.2 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.5-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1-.1 1.2-.1 1.5-.1 4.7s0 3.5.1 4.7c.1 1.1.2 1.7.4 2.1.2.5.5.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.5.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.5 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.5.1-4.7s0-3.5-.1-4.7c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.5-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.5-.1-4.7-.1zm0 3.4c2.5 0 4.4 2 4.4 4.4s-2 4.4-4.4 4.4-4.4-2-4.4-4.4 1.9-4.4 4.4-4.4zm0 7.3c1.6 0 2.9-1.3 2.9-2.9 0-1.6-1.3-2.9-2.9-2.9-1.6 0-2.9 1.3-2.9 2.9 0 1.6 1.3 2.9 2.9 2.9zm5.6-7.5c0 .6-.5 1-1 1-.6 0-1-.5-1-1s.5-1 1-1c.6 0 1 .4 1 1z"/></svg>
+                        </a>
+                        <a href="#" aria-label="WhatsApp DoaJá" title="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2.1-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4 0 1.4 1 2.8 1.2 3 .1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.2-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.7.4 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3.1 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.4 0-4.5 3.7-8.2 8.2-8.2s8.2 3.7 8.2 8.2-3.7 8.2-8.1 8.2z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="rodape-coluna">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="paginas/sobre-nos.html">Sobre Nós</a></li>
+                        <li><a href="paginas/servicos.html">Serviços</a></li>
+                        <li><a href="paginas/galeria.html">Galeria</a></li>
+                        <li><a href="paginas/blog.html">Blog</a></li>
+                        <li><a href="paginas/testemunhos.html">Testemunhos</a></li>
+                        <li><a href="paginas/faq.html">FAQ</a></li>
+                        <li><a href="paginas/mapa-site.html">Mapa do Site</a></li>
+                    </ul>
+                </div>
+
+                <div class="rodape-coluna">
+                    <h4>Contactos</h4>
+                    <ul class="rodape-contactos">
+                        <li>
+                            <span class="rodape-contactos__icone">📍</span>
+                            <span>Rua da Independência, 145<br>Benguela, Angola</span>
+                        </li>
+                        <li>
+                            <span class="rodape-contactos__icone">📞</span>
+                            <span>+244 923 456 789</span>
+                        </li>
+                        <li>
+                            <span class="rodape-contactos__icone">✉</span>
+                            <span>contacto@doaja.ao</span>
+                        </li>
+                        <li>
+                            <span class="rodape-contactos__icone">🕐</span>
+                            <span>Seg–Sex: 08h–18h<br>Sáb: 09h–13h</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rodape-coluna">
+                    <h4>Newsletter</h4>
+                    <p>Recebe novidades sobre campanhas de doação em Benguela.</p>
+                    <form class="rodape-newsletter" action="paginas/newsletter.html" method="post">
+                        <input type="email" name="email-newsletter" class="rodape-newsletter__campo" placeholder="O teu e-mail" required>
+                        <button type="submit" class="rodape-newsletter__botao">Subscrever</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="rodape-direitos">
+                <p>
+                    &copy; 2026 DoaJá. Todos os direitos reservados.
+                    | <a href="paginas/politica-privacidade.html">Política de Privacidade</a>
+                    | <a href="paginas/termos-condicoes.html">Termos e Condições</a>
+                    | <a href="paginas/mapa-site.html">Mapa do Site</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/principal.js" defer></script>
+    <script src="js/validacao-formulario.js" defer></script>
+    <script src="js/carrossel.js" defer></script>
+</body>
+</html>

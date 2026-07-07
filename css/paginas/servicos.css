@@ -1,0 +1,219 @@
+/* ================================================
+   DoaJá - Estilos específicos da página Serviços
+   ================================================ */
+
+/* ---------- Blocos de Serviço ---------- */
+.servico-bloco {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-extra);
+    align-items: center;
+    margin-bottom: var(--espaco-extra);
+}
+
+.servico-bloco--invertido {
+    direction: rtl;
+}
+
+.servico-bloco--invertido > * {
+    direction: ltr;
+}
+
+.servico-bloco__imagem img {
+    width: 100%;
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-media);
+}
+
+.servico-bloco__texto h3 {
+    color: var(--cor-primaria);
+    font-size: 1.75rem;
+    margin-bottom: var(--espaco-medio);
+}
+
+.servico-bloco__texto h4 {
+    margin-top: var(--espaco-medio);
+    margin-bottom: var(--espaco-pequeno);
+    color: var(--cor-texto);
+}
+
+.servico-bloco__texto ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+}
+
+.servico-bloco__texto ul li {
+    padding: var(--espaco-pequeno) 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: var(--cor-texto-claro);
+}
+
+.servico-bloco__texto ul li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--cor-secundaria);
+    font-weight: 700;
+}
+
+.aviso-importante {
+    background-color: rgba(245, 158, 11, 0.1);
+    border-left: 4px solid var(--cor-aviso);
+    padding: var(--espaco-medio);
+    border-radius: var(--borda-raio);
+    margin-top: var(--espaco-medio);
+    color: var(--cor-texto);
+}
+
+/* ---------- Processo ---------- */
+.processo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.processo-cartao {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    box-shadow: var(--sombra-suave);
+    transition: var(--transicao-media);
+    position: relative;
+    overflow: hidden;
+}
+
+.processo-cartao:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--sombra-media);
+}
+
+.processo-cartao__numero {
+    font-family: var(--fonte-titulos);
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: var(--cor-creme-escuro);
+    line-height: 1;
+    margin-bottom: var(--espaco-pequeno);
+    display: block;
+}
+
+.processo-cartao h3 {
+    font-size: 1.2rem;
+    margin-bottom: var(--espaco-pequeno);
+}
+
+.processo-cartao p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ---------- Recolha ---------- */
+.recolha-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espaco-grande);
+    align-items: center;
+}
+
+.lista-vantagens {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+    margin-bottom: var(--espaco-grande);
+}
+
+.lista-vantagens li {
+    padding: var(--espaco-pequeno) 0;
+    padding-left: 2rem;
+    position: relative;
+    color: var(--cor-texto-claro);
+}
+
+.lista-vantagens li::before {
+    content: '★';
+    position: absolute;
+    left: 0;
+    color: var(--cor-primaria);
+}
+
+.recolha-info {
+    background-color: var(--cor-creme-escuro);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+}
+
+.recolha-info h3 {
+    color: var(--cor-primaria);
+    margin-bottom: var(--espaco-medio);
+}
+
+.bairros-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-pequeno);
+}
+
+.bairro-pill {
+    background-color: var(--cor-branca);
+    padding: 0.4rem 0.875rem;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    color: var(--cor-texto);
+    font-weight: 500;
+    border: 2px solid var(--cor-secundaria);
+}
+
+/* ---------- Parceiros ---------- */
+.parceiros-passos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--espaco-medio);
+}
+
+.parceiro-passo {
+    background-color: var(--cor-branca);
+    padding: var(--espaco-grande);
+    border-radius: var(--borda-raio-grande);
+    text-align: center;
+    border-top: 4px solid var(--cor-secundaria);
+}
+
+.parceiro-passo strong {
+    display: block;
+    color: var(--cor-secundaria);
+    font-size: 1.1rem;
+    margin-bottom: var(--espaco-pequeno);
+    font-family: var(--fonte-titulos);
+}
+
+.parceiro-passo p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 968px) {
+    .servico-bloco,
+    .servico-bloco--invertido {
+        grid-template-columns: 1fr;
+        direction: ltr;
+    }
+
+    .processo-grid,
+    .parceiros-passos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .recolha-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .processo-grid,
+    .parceiros-passos {
+        grid-template-columns: 1fr;
+    }
+}

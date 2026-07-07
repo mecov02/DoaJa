@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Blog do DoaJá com artigos sobre solidariedade, dicas de doação e impacto social em Benguela.">
+    <meta name="keywords" content="blog DoaJá, artigos doação, solidariedade Angola, dicas doação">
+    <title>Blog - DoaJá | Artigos e Notícias</title>
+
+    <link rel="icon" type="image/svg+xml" href="../imagens/logotipo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/cabecalho.css">
+    <link rel="stylesheet" href="../css/rodape.css">
+    <link rel="stylesheet" href="../css/paginas/blog.css">
+    <link rel="stylesheet" href="../css/responsivo.css">
+    <link rel="stylesheet" href="../css/modo-escuro.css">
+
+    <!-- Google Analytics (substituir G-XXXXXXXXXX pelo teu ID real) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+</head>
+<body>
+
+    <header id="cabecalho-principal">
+        <div class="cabecalho-container">
+            <a href="../index.html" class="logo-link"><img src="../imagens/logotipo/logo-doaja.svg" alt="Logótipo DoaJá" class="logo"></a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-hamburger" aria-label="Abrir menu"><span></span><span></span><span></span></label>
+            <nav id="menu-principal" class="menu-principal" aria-label="Menu principal">
+                <ul class="menu-lista">
+                    <li><a href="../index.html">Início</a></li>
+                    <li><a href="sobre-nos.html">Sobre Nós</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="blog.html" class="ativo">Blog</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contactos.html" class="botao-cta">Doar Agora</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="banner-pagina">
+            <div class="container">
+                <h1 class="banner-pagina__titulo">Blog DoaJá</h1>
+                <p class="banner-pagina__subtitulo">Histórias, dicas e novidades sobre solidariedade em Benguela.</p>
+            </div>
+        </section>
+
+        <nav class="migalhas" aria-label="Caminho de navegação">
+            <div class="container">
+                <ol class="migalhas__lista">
+                    <li class="migalhas__item"><a href="../index.html">Início</a></li>
+                    <li class="migalhas__item">Blog</li>
+                </ol>
+            </div>
+        </nav>
+
+        <!-- ============ ARTIGO EM DESTAQUE ============ -->
+        <section class="seccao">
+            <div class="container">
+                <article class="artigo-destaque">
+                    <img src="../imagens/banners/imagem-blog.svg" alt="Imagem do artigo em destaque" class="artigo-destaque__imagem">
+                    <div class="artigo-destaque__conteudo">
+                        <span class="artigo-categoria">Em Destaque</span>
+                        <h2>Como o DoaJá ajudou 500 famílias em Benguela durante o Natal de 2025</h2>
+                        <div class="artigo-meta">
+                            <span>📅 15 Janeiro 2026</span>
+                            <span>👤 Maria João Silva</span>
+                            <span>⏱ 5 min de leitura</span>
+                        </div>
+                        <p>
+                            O Natal é uma época especial e em 2025 conseguimos chegar a um número recorde de famílias graças à mobilização da comunidade benguelense. Neste artigo contamos a história da nossa maior campanha até hoje, com detalhes sobre como organizámos a logística, quantas doações recebemos e o impacto real nas instituições parceiras...
+                        </p>
+                        <a href="#" class="botao botao-principal">Ler Artigo Completo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ============ FILTROS POR CATEGORIA ============ -->
+        <section class="seccao seccao--escura">
+            <div class="container">
+                <div class="filtros-categoria">
+                    <button class="filtro-botao ativo">Todos</button>
+                    <button class="filtro-botao">Notícias</button>
+                    <button class="filtro-botao">Dicas</button>
+                    <button class="filtro-botao">Histórias</button>
+                    <button class="filtro-botao">Campanhas</button>
+                </div>
+
+                <!-- ============ GRID DE ARTIGOS ============ -->
+                <div class="artigos-grid">
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Dicas</span>
+                            <h3>5 dicas para organizar uma doação de alimentos em casa</h3>
+                            <p>Aprende a separar, embalar e preparar a tua doação para que chegue em perfeitas condições às instituições.</p>
+                            <div class="artigo-meta">
+                                <span>📅 10 Maio 2026</span>
+                                <span>⏱ 3 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Histórias</span>
+                            <h3>A história do Lar da Esperança da Catumbela</h3>
+                            <p>Conhece o lar que acolhe 80 crianças e que recebe apoio mensal das nossas doações em Benguela.</p>
+                            <div class="artigo-meta">
+                                <span>📅 25 Abril 2026</span>
+                                <span>⏱ 7 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Campanhas</span>
+                            <h3>Campanha "Volta às Aulas" arranca em Agosto</h3>
+                            <p>Estamos a recolher uniformes escolares, mochilas e materiais para crianças em idade escolar.</p>
+                            <div class="artigo-meta">
+                                <span>📅 15 Abril 2026</span>
+                                <span>⏱ 4 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Notícias</span>
+                            <h3>DoaJá ultrapassa 15 toneladas de alimentos distribuídos</h3>
+                            <p>Atingimos um novo marco graças à generosidade dos doadores de Benguela. Conhece os números.</p>
+                            <div class="artigo-meta">
+                                <span>📅 02 Abril 2026</span>
+                                <span>⏱ 2 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Dicas</span>
+                            <h3>Como envolver a tua empresa em ações solidárias</h3>
+                            <p>Guia prático para empresas de Benguela que querem criar programas de doação para os colaboradores.</p>
+                            <div class="artigo-meta">
+                                <span>📅 20 Março 2026</span>
+                                <span>⏱ 6 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+
+                    <article class="artigo-cartao">
+                        <img src="../imagens/banners/imagem-blog.svg" alt="Capa do artigo" class="artigo-cartao__imagem">
+                        <div class="artigo-cartao__conteudo">
+                            <span class="artigo-categoria">Histórias</span>
+                            <h3>Voluntários: o coração do DoaJá</h3>
+                            <p>Conhece os voluntários que dedicam o seu tempo para que cada doação chegue ao destino certo.</p>
+                            <div class="artigo-meta">
+                                <span>📅 05 Março 2026</span>
+                                <span>⏱ 5 min</span>
+                            </div>
+                            <a href="#" class="artigo-link">Ler mais →</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- ============ PAGINAÇÃO ============ -->
+                <div class="paginacao">
+                    <a href="#" class="paginacao-link ativo">1</a>
+                    <a href="#" class="paginacao-link">2</a>
+                    <a href="#" class="paginacao-link">3</a>
+                    <a href="#" class="paginacao-link">Próximo →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ NEWSLETTER ============ -->
+        <section class="seccao seccao--primaria texto-centro">
+            <div class="container">
+                <h2>Não percas nenhum artigo</h2>
+                <p>Subscreve a nossa newsletter e recebe os melhores artigos diretamente no teu e-mail.</p>
+                <div class="margem-topo-grande">
+                    <a href="newsletter.html" class="botao botao-branco">Subscrever Newsletter</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="rodape-principal">
+        <div class="rodape-container">
+            <div class="rodape-conteudo">
+                <div class="rodape-coluna rodape-sobre">
+                    <div class="rodape-sobre__logo">Doa<span>Já</span></div>
+                    <p>Plataforma de doação solidária em Benguela. Ligamos doadores generosos a instituições de caridade que transformam vidas todos os dias.</p>
+                    <div class="redes-sociais">
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1.1.4 2.2.1 1.2.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1.1.4-2.2.4-1.2.1-1.6.1-4.8.1zm0 5.6c-2.4 0-4.4 2-4.4 4.4s2 4.4 4.4 4.4 4.4-2 4.4-4.4-2-4.4-4.4-4.4z"/></svg></a>
+                        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.7.4 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3.1 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+                    </div>
+                </div>
+                <div class="rodape-coluna">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="../index.html">Início</a></li>
+                        <li><a href="sobre-nos.html">Sobre Nós</a></li>
+                        <li><a href="servicos.html">Serviços</a></li>
+                        <li><a href="galeria.html">Galeria</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="testemunhos.html">Testemunhos</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="mapa-site.html">Mapa do Site</a></li>
+                    </ul>
+                </div>
+                <div class="rodape-coluna">
+                    <h4>Contactos</h4>
+                    <ul class="rodape-contactos">
+                        <li><span class="rodape-contactos__icone">📍</span><span>Rua da Independência, 145<br>Benguela, Angola</span></li>
+                        <li><span class="rodape-contactos__icone">📞</span><span>+244 923 456 789</span></li>
+                        <li><span class="rodape-contactos__icone">✉</span><span>contacto@doaja.ao</span></li>
+                        <li><span class="rodape-contactos__icone">🕐</span><span>Seg–Sex: 08h–18h<br>Sáb: 09h–13h</span></li>
+                    </ul>
+                </div>
+                <div class="rodape-coluna">
+                    <h4>Newsletter</h4>
+                    <p>Recebe novidades sobre campanhas de doação em Benguela.</p>
+                    <form class="rodape-newsletter" action="newsletter.html" method="post">
+                        <input type="email" name="email-newsletter" class="rodape-newsletter__campo" placeholder="O teu e-mail" required>
+                        <button type="submit" class="rodape-newsletter__botao">Subscrever</button>
+                    </form>
+                </div>
+            </div>
+            <div class="rodape-direitos">
+                <p>&copy; 2026 DoaJá. Todos os direitos reservados. | <a href="politica-privacidade.html">Política de Privacidade</a> | <a href="termos-condicoes.html">Termos e Condições</a> | <a href="mapa-site.html">Mapa do Site</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/principal.js" defer></script>
+    <script src="../js/validacao-formulario.js" defer></script>
+    <script src="../js/carrossel.js" defer></script>
+</body>
+</html>
